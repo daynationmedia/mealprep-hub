@@ -1,0 +1,16 @@
+title: "Prep & Plate"
+description: "Simple recipes and weekly meal prep ideas."
+url: "https://username-kamu.github.io"
+baseurl: "/mealprep-hub" # Kosongkan ("") jika pakai custom domain
+
+collections:
+  recipes:
+    output: true
+    permalink: /recipes/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: "recipes"
+    values:
+      layout: "recipe"
